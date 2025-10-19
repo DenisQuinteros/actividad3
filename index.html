@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad 3 - Formulario con Validaciones</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Formulario de Registro</h1>
+    <form id="formulario">
+      <div class="campo">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+        <small class="error"></small>
+      </div>
+
+      <div class="campo">
+        <label for="correo">Correo:</label>
+        <input type="email" id="correo" name="correo" required>
+        <small class="error"></small>
+      </div>
+
+      <div class="campo">
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad" name="edad" required>
+        <small class="error"></small>
+      </div>
+
+      <div class="campo">
+        <label for="password">Contraseña:</label>
+        <input type="password" id="password" name="password" required>
+        <small class="error"></small>
+      </div>
+
+      <button type="submit">Registrarse</button>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
